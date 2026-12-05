@@ -25,7 +25,7 @@ The pages have an `id:` but no `path:` in their front matter. The source's mappi
 ```
 
 The pages use standard Markdown and the `note` block of the default `minimal` site template, so they render on a
-site made with `foliwake create`. The links between the pages assume the `/demo` paths above.
+site made with `foliwake create`. A page that uses a block says so with `authoring: blocks-v3` in its front matter. The links between the pages assume the `/demo` paths above.
 
 To try your own changes, fork the repository and point your source at the fork.
 
