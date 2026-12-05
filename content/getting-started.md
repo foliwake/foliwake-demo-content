@@ -21,6 +21,8 @@ description: What a page in this repository looks like.
 
 There is no `path:` line: the site decides where the page is published.
 
+## Change a page
+
 :::note
 
 ### Try it
